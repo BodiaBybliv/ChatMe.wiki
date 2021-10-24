@@ -1,4 +1,4 @@
-## Overview
+## Architecture
 This application consists of three levels:
 
 **Data Access Layer**
@@ -27,3 +27,5 @@ The main role of the presentation layer is to display the UI and to respond to u
 Authentication will be done using **JWT tokens**. We are going to have refresh token as well in order to secure user data in case the token is stolen.
 
 To send messages we will use **SignalR**. It is an open-source library that enables server-side code to push content to clients instantly.
+
+## Roles use case diagram
